@@ -1,5 +1,6 @@
 ```ruby
 include_recipe 'resource-control'
+include_recipe 'smf'
 
 current_path = '/opt/my-app/app/current'
 rails_env = node.chef_environment
