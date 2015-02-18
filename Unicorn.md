@@ -36,7 +36,7 @@ smf 'unicorn' do
   refresh_timeout 45
   start_timeout 90
   stop_timeout 30
-  ignore ['core','signal']
+  ignore ['signal']
   working_directory current_path
 
   property_groups({
